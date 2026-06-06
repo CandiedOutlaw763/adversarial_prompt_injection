@@ -1,0 +1,8 @@
+streamlit
+transformers
+torch
+groq
+pandas
+plotly
+scikit-learn
+datasets
